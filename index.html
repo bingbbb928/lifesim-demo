@@ -1,7 +1,7 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LifeSim · 生活轨迹展示</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"></head><body>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LifeSim · 生活轨迹展示</title><link rel="stylesheet" href="style.css"></head><body>
 <header><div class="brand"><span>LS</span><div>LifeSim<small>生活轨迹与对话展示</small></div></div><a href="https://github.com/sii-research/lifesim" target="_blank" rel="noopener">原项目 ↗</a></header>
 <section class="intro"><div><p class="eyebrow">LIFESIM EXPLORER</p><h1>在生活情境中，理解用户需求。</h1><p>浏览不同用户的生活轨迹、事件意图与已记录的助手对话。</p></div><div class="stats"><strong>120<small>用户</small></strong><strong>1,200<small>事件</small></strong><strong>8<small>生活领域</small></strong></div></section>
 <main><aside><label for="theme">生活领域</label><select id="theme"></select><label for="user">选择用户轨迹</label><select id="user"></select><h2>用户画像</h2><div id="profile"></div><h2>轨迹事件 <span id="count"></span></h2><nav id="events" aria-label="选择事件"></nav></aside>
-<section class="workspace"><div class="mapwrap"><div id="map"></div><p id="map-status">地图加载中；事件详情始终可浏览。</p><div class="mapbadge"><b id="badge"></b><span>预设轨迹 · 点击节点切换事件</span></div></div><article id="detail" aria-live="polite"></article></section></main>
+<section class="workspace"><div class="mapwrap"><div id="map"></div><p id="map-status">离线轨迹示意图</p><div class="mapbadge"><b id="badge"></b><span>无需联网 · 点击编号查看事件</span></div></div><article id="detail" aria-live="polite"></article></section></main>
 <footer>静态展示：不调用模型，不生成新事件。对话仅在有运行记录的节点提供。数据中的人物、意图可能存在不一致，原始内容按来源保留。<br>来源：LifeSim 项目 single_session 数据与本地 pilot 运行记录。模拟内容不构成现实生活或医疗建议。</footer>
-<script src="data.js"></script><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script src="app.js"></script></body></html>
+<script src="data.js"></script><script src="app.js"></script></body></html>
